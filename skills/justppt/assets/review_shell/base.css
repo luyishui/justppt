@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #172033;
+  background: #f7f8fa;
+}
+
+.shell {
+  max-width: 1180px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+.slide {
+  border: 1px solid #d9e1ef;
+  border-radius: 8px;
+  background: #fff;
+  margin: 18px 0;
+  overflow: hidden;
+}
+
+.slide-preview {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #eef3fb, #f8fafc);
+  padding: 32px;
+}
+
+.layers {
+  padding: 18px 22px;
+}
+
+code {
+  background: #eef3fb;
+  padding: 2px 5px;
+  border-radius: 4px;
+}

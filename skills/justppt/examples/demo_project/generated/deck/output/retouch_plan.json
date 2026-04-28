@@ -1,0 +1,19 @@
+{
+  "schema_version": "justppt-retouch-plan-v1",
+  "actions": [
+    {
+      "slide_id": "S02",
+      "target_layer": "body_points",
+      "route": "edit_native_text",
+      "change_request": "把机会页正文压缩成更适合投资人阅读的三条短句。",
+      "status": "planned_only_v1"
+    },
+    {
+      "slide_id": "S03",
+      "target_layer": "hero_visual",
+      "route": "regenerate_placeholder_image",
+      "change_request": "主视觉更偏企业级产品演示，不要太抽象。",
+      "status": "planned_only_v1"
+    }
+  ]
+}

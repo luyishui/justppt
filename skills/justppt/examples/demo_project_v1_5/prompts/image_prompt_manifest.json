@@ -1,0 +1,214 @@
+{
+  "version": "1.5",
+  "project_id": "demo_project_v1_5",
+  "canvas": {
+    "width_px": 1792,
+    "height_px": 1024,
+    "ratio": "16:9",
+    "ppt_width_in": 13.333,
+    "ppt_height_in": 7.5
+  },
+  "provider": "configured_at_generation",
+  "tasks": [
+    {
+      "task_id": "IMG_S01_BACKGROUND",
+      "slide_id": "S01",
+      "layer_id": "background",
+      "image_task_type": "fullpage_background_generation",
+      "prompt": "Placeholder background for JustPPT V1.5 Image Demo. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        1792,
+        1024
+      ],
+      "bbox": [
+        0,
+        0,
+        1792,
+        1024
+      ],
+      "expected_usage": "background",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S01_HERO_VISUAL",
+      "slide_id": "S01",
+      "layer_id": "hero_visual",
+      "image_task_type": "hero_visual_generation",
+      "prompt": "Placeholder hero visual for JustPPT V1.5 Image Demo. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        610,
+        520
+      ],
+      "bbox": [
+        1030,
+        170,
+        610,
+        520
+      ],
+      "expected_usage": "hero_visual",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S02_BACKGROUND",
+      "slide_id": "S02",
+      "layer_id": "background",
+      "image_task_type": "fullpage_background_generation",
+      "prompt": "Placeholder background for Agenda: V1, V1.5, V2.. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        1792,
+        1024
+      ],
+      "bbox": [
+        0,
+        0,
+        1792,
+        1024
+      ],
+      "expected_usage": "background",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S02_HERO_VISUAL",
+      "slide_id": "S02",
+      "layer_id": "hero_visual",
+      "image_task_type": "hero_visual_generation",
+      "prompt": "Placeholder hero visual for Agenda: V1, V1.5, V2.. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        610,
+        520
+      ],
+      "bbox": [
+        1030,
+        170,
+        610,
+        520
+      ],
+      "expected_usage": "hero_visual",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S03_BACKGROUND",
+      "slide_id": "S03",
+      "layer_id": "background",
+      "image_task_type": "fullpage_background_generation",
+      "prompt": "Placeholder background for Trend: fast editable PPT drafts.. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        1792,
+        1024
+      ],
+      "bbox": [
+        0,
+        0,
+        1792,
+        1024
+      ],
+      "expected_usage": "background",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S03_HERO_VISUAL",
+      "slide_id": "S03",
+      "layer_id": "hero_visual",
+      "image_task_type": "hero_visual_generation",
+      "prompt": "Placeholder hero visual for Trend: fast editable PPT drafts.. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        610,
+        520
+      ],
+      "bbox": [
+        1030,
+        170,
+        610,
+        520
+      ],
+      "expected_usage": "hero_visual",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S04_BACKGROUND",
+      "slide_id": "S04",
+      "layer_id": "background",
+      "image_task_type": "fullpage_background_generation",
+      "prompt": "Placeholder background for Solution: images enter manifest assembly.. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        1792,
+        1024
+      ],
+      "bbox": [
+        0,
+        0,
+        1792,
+        1024
+      ],
+      "expected_usage": "background",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S04_HERO_VISUAL",
+      "slide_id": "S04",
+      "layer_id": "hero_visual",
+      "image_task_type": "hero_visual_generation",
+      "prompt": "Placeholder hero visual for Solution: images enter manifest assembly.. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        610,
+        520
+      ],
+      "bbox": [
+        1030,
+        170,
+        610,
+        520
+      ],
+      "expected_usage": "hero_visual",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S05_BACKGROUND",
+      "slide_id": "S05",
+      "layer_id": "background",
+      "image_task_type": "fullpage_background_generation",
+      "prompt": "Placeholder background for Summary: visual assets plus native text.. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        1792,
+        1024
+      ],
+      "bbox": [
+        0,
+        0,
+        1792,
+        1024
+      ],
+      "expected_usage": "background",
+      "text_policy": "no_baked_text"
+    },
+    {
+      "task_id": "IMG_S05_HERO_VISUAL",
+      "slide_id": "S05",
+      "layer_id": "hero_visual",
+      "image_task_type": "hero_visual_generation",
+      "prompt": "Placeholder hero visual for Summary: visual assets plus native text.. Premium business presentation visual. No readable text, no logos, no watermarks.",
+      "negative_prompt": "readable text, watermark, logo, distorted typography",
+      "target_size_px": [
+        610,
+        520
+      ],
+      "bbox": [
+        1030,
+        170,
+        610,
+        520
+      ],
+      "expected_usage": "hero_visual",
+      "text_policy": "no_baked_text"
+    }
+  ]
+}

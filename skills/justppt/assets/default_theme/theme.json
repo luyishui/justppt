@@ -1,0 +1,15 @@
+{
+  "name": "justppt-default-v1",
+  "colors": {
+    "background": "F7F8FA",
+    "surface": "FFFFFF",
+    "text": "172033",
+    "muted": "667085",
+    "accent": "2F6FED",
+    "accent_soft": "E8EEF8"
+  },
+  "fonts": {
+    "title": "Aptos Display",
+    "body": "Aptos"
+  }
+}

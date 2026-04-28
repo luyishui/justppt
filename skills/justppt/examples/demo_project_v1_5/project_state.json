@@ -1,0 +1,47 @@
+{
+  "schema_version": "justppt-project-state-v1",
+  "project_id": "demo_project_v1_5",
+  "status": "retouch_planned",
+  "current_stage": "retouch_planned",
+  "version": "v1.5",
+  "created_by": "justppt",
+  "confirmed": {
+    "content_plan": true,
+    "design_direction": true,
+    "slide_blueprint": true,
+    "sample_pages": false,
+    "full_generation": false
+  },
+  "canvas": {
+    "width_px": 1792,
+    "height_px": 1024,
+    "ratio": "16:9",
+    "ppt_width_in": 13.333,
+    "ppt_height_in": 7.5
+  },
+  "inputs": {
+    "brief": "inputs/brief.md",
+    "template": null,
+    "materials": []
+  },
+  "artifacts": {
+    "content_report": null,
+    "user_plan_normalized": "user_plan_normalized.json",
+    "design_spec": "design_spec.md",
+    "slide_blueprint": "slide_blueprint.md",
+    "template_profile": "template_profile.json",
+    "layer_manifest": "layer_manifest.json",
+    "image_prompt_manifest": "prompts/image_prompt_manifest.json",
+    "pptx": "output/deck_v1_5.pptx",
+    "qa_report": "output/qa_report.json",
+    "review_html": "output/review.html",
+    "retouch_plan": "output/retouch_plan.json",
+    "image_generation_report": "image_generation_report.json",
+    "asset_registry": "asset_registry.json",
+    "preview_manifest": "output/preview_manifest.json"
+  },
+  "next_step": "V1 stops after retouch planning; execute manually or in a later version.",
+  "risk_notes": [],
+  "created_at": "2026-04-28T11:57:52.389657+00:00",
+  "updated_at": "2026-04-28T11:58:08.244697+00:00"
+}

@@ -1,0 +1,3 @@
+display_name: JustPPT
+short_description: Editable-text PPT workflow with V1.5 image asset support.
+default_prompt: Create a JustPPT deck project from my brief, keep text editable, use bitmap layers for visuals, profile any template I provide, and use V1 or V1.5 based on whether real/mock image assets are needed.

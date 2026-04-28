@@ -1,0 +1,90 @@
+{
+  "schema_version": "justppt-user-plan-normalized-v1",
+  "input_mode": "page-plan",
+  "summary": "Normalized user plan for JustPPT V1.5 Image Demo",
+  "slides": [
+    {
+      "slide_id": "S01",
+      "slide_type": "cover",
+      "title": "JustPPT V1.5 Image Demo",
+      "message_goal": "JustPPT V1.5 Image Demo",
+      "content_blocks": [
+        "JustPPT V1.5 Image Demo"
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": true,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S02",
+      "slide_type": "body",
+      "title": "Agenda: V1, V1.5, V2.",
+      "message_goal": "Agenda: V1, V1.5, V2.",
+      "content_blocks": [
+        "Agenda: V1, V1.5, V2."
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S03",
+      "slide_type": "body",
+      "title": "Trend: fast editable PPT drafts.",
+      "message_goal": "Trend: fast editable PPT drafts.",
+      "content_blocks": [
+        "Trend: fast editable PPT drafts."
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S04",
+      "slide_type": "body",
+      "title": "Solution: images enter manifest assembly.",
+      "message_goal": "Solution: images enter manifest assembly.",
+      "content_blocks": [
+        "Solution: images enter manifest assembly."
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S05",
+      "slide_type": "body",
+      "title": "Summary: visual assets plus native text.",
+      "message_goal": "Summary: visual assets plus native text.",
+      "content_blocks": [
+        "Summary: visual assets plus native text."
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    }
+  ],
+  "risk_notes": [
+    "User plan preserved; confirm density and missing evidence before generation."
+  ]
+}

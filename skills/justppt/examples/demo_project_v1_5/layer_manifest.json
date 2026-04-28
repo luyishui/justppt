@@ -1,0 +1,713 @@
+{
+  "schema_version": "justppt-layer-manifest-v1",
+  "canvas": {
+    "width_px": 1792,
+    "height_px": 1024,
+    "ratio": "16:9",
+    "ppt_width_in": 13.333,
+    "ppt_height_in": 7.5
+  },
+  "template_constraints": {
+    "margin_px": 64,
+    "title_zone": [
+      96,
+      72,
+      1000,
+      150
+    ],
+    "footer_zone": [
+      96,
+      940,
+      1600,
+      48
+    ],
+    "logo_zone": [
+      1500,
+      900,
+      220,
+      72
+    ]
+  },
+  "slides": [
+    {
+      "slide_id": "S01",
+      "slide_type": "cover",
+      "title": "JustPPT V1.5 Image Demo",
+      "layers": [
+        {
+          "layer_id": "background",
+          "role": "background_atmosphere",
+          "renderer": "bitmap_fullpage",
+          "bbox": [
+            0,
+            0,
+            1792,
+            1024
+          ],
+          "editable": false,
+          "z_index": 0,
+          "prompt": "Placeholder background for JustPPT V1.5 Image Demo",
+          "asset_ref": {
+            "asset_id": "asset_s01_background_v001",
+            "task_id": "IMG_S01_BACKGROUND",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "background",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S01_background.png"
+        },
+        {
+          "layer_id": "hero_visual",
+          "role": "hero_visual",
+          "renderer": "bitmap_region",
+          "bbox": [
+            1030,
+            170,
+            610,
+            520
+          ],
+          "editable": "replaceable",
+          "z_index": 10,
+          "prompt": "Placeholder hero visual for JustPPT V1.5 Image Demo",
+          "asset_ref": {
+            "asset_id": "asset_s01_hero_visual_v001",
+            "task_id": "IMG_S01_HERO_VISUAL",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "hero",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S01_hero_visual.png"
+        },
+        {
+          "layer_id": "body_container",
+          "role": "container_system",
+          "renderer": "native_shape",
+          "bbox": [
+            84,
+            235,
+            820,
+            560
+          ],
+          "editable": true,
+          "z_index": 20
+        },
+        {
+          "layer_id": "main_title",
+          "role": "title_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            88,
+            960,
+            128
+          ],
+          "editable": true,
+          "z_index": 100,
+          "text": "JustPPT V1.5 Image Demo",
+          "font_size": 40
+        },
+        {
+          "layer_id": "body_points",
+          "role": "body_text",
+          "renderer": "native_text",
+          "bbox": [
+            120,
+            280,
+            760,
+            420
+          ],
+          "editable": true,
+          "z_index": 110,
+          "text": "- JustPPT V1.5 Image Demo",
+          "font_size": 22
+        },
+        {
+          "layer_id": "footer",
+          "role": "footer_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            940,
+            900,
+            40
+          ],
+          "editable": true,
+          "z_index": 120,
+          "text": "justppt V1",
+          "font_size": 11
+        },
+        {
+          "layer_id": "page_number",
+          "role": "page_number",
+          "renderer": "native_text",
+          "bbox": [
+            1600,
+            940,
+            96,
+            40
+          ],
+          "editable": true,
+          "z_index": 121,
+          "text": "1/5",
+          "font_size": 11
+        }
+      ],
+      "qa_rules": {
+        "check_text_contrast": true,
+        "check_layer_overlap": true,
+        "check_template_safe_zone": true,
+        "check_text_not_burned_into_images": true
+      }
+    },
+    {
+      "slide_id": "S02",
+      "slide_type": "body",
+      "title": "Agenda: V1, V1.5, V2.",
+      "layers": [
+        {
+          "layer_id": "background",
+          "role": "background_atmosphere",
+          "renderer": "bitmap_fullpage",
+          "bbox": [
+            0,
+            0,
+            1792,
+            1024
+          ],
+          "editable": false,
+          "z_index": 0,
+          "prompt": "Placeholder background for Agenda: V1, V1.5, V2.",
+          "asset_ref": {
+            "asset_id": "asset_s02_background_v001",
+            "task_id": "IMG_S02_BACKGROUND",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "background",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S02_background.png"
+        },
+        {
+          "layer_id": "hero_visual",
+          "role": "hero_visual",
+          "renderer": "bitmap_region",
+          "bbox": [
+            1030,
+            170,
+            610,
+            520
+          ],
+          "editable": "replaceable",
+          "z_index": 10,
+          "prompt": "Placeholder hero visual for Agenda: V1, V1.5, V2.",
+          "asset_ref": {
+            "asset_id": "asset_s02_hero_visual_v001",
+            "task_id": "IMG_S02_HERO_VISUAL",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "hero",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S02_hero_visual.png"
+        },
+        {
+          "layer_id": "body_container",
+          "role": "container_system",
+          "renderer": "native_shape",
+          "bbox": [
+            84,
+            235,
+            820,
+            560
+          ],
+          "editable": true,
+          "z_index": 20
+        },
+        {
+          "layer_id": "main_title",
+          "role": "title_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            88,
+            960,
+            128
+          ],
+          "editable": true,
+          "z_index": 100,
+          "text": "Agenda: V1, V1.5, V2.",
+          "font_size": 34
+        },
+        {
+          "layer_id": "body_points",
+          "role": "body_text",
+          "renderer": "native_text",
+          "bbox": [
+            120,
+            280,
+            760,
+            420
+          ],
+          "editable": true,
+          "z_index": 110,
+          "text": "- Agenda: V1, V1.5, V2.",
+          "font_size": 22
+        },
+        {
+          "layer_id": "footer",
+          "role": "footer_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            940,
+            900,
+            40
+          ],
+          "editable": true,
+          "z_index": 120,
+          "text": "justppt V1",
+          "font_size": 11
+        },
+        {
+          "layer_id": "page_number",
+          "role": "page_number",
+          "renderer": "native_text",
+          "bbox": [
+            1600,
+            940,
+            96,
+            40
+          ],
+          "editable": true,
+          "z_index": 121,
+          "text": "2/5",
+          "font_size": 11
+        }
+      ],
+      "qa_rules": {
+        "check_text_contrast": true,
+        "check_layer_overlap": true,
+        "check_template_safe_zone": true,
+        "check_text_not_burned_into_images": true
+      }
+    },
+    {
+      "slide_id": "S03",
+      "slide_type": "body",
+      "title": "Trend: fast editable PPT drafts.",
+      "layers": [
+        {
+          "layer_id": "background",
+          "role": "background_atmosphere",
+          "renderer": "bitmap_fullpage",
+          "bbox": [
+            0,
+            0,
+            1792,
+            1024
+          ],
+          "editable": false,
+          "z_index": 0,
+          "prompt": "Placeholder background for Trend: fast editable PPT drafts.",
+          "asset_ref": {
+            "asset_id": "asset_s03_background_v001",
+            "task_id": "IMG_S03_BACKGROUND",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "background",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S03_background.png"
+        },
+        {
+          "layer_id": "hero_visual",
+          "role": "hero_visual",
+          "renderer": "bitmap_region",
+          "bbox": [
+            1030,
+            170,
+            610,
+            520
+          ],
+          "editable": "replaceable",
+          "z_index": 10,
+          "prompt": "Placeholder hero visual for Trend: fast editable PPT drafts.",
+          "asset_ref": {
+            "asset_id": "asset_s03_hero_visual_v001",
+            "task_id": "IMG_S03_HERO_VISUAL",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "hero",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S03_hero_visual.png"
+        },
+        {
+          "layer_id": "body_container",
+          "role": "container_system",
+          "renderer": "native_shape",
+          "bbox": [
+            84,
+            235,
+            820,
+            560
+          ],
+          "editable": true,
+          "z_index": 20
+        },
+        {
+          "layer_id": "main_title",
+          "role": "title_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            88,
+            960,
+            128
+          ],
+          "editable": true,
+          "z_index": 100,
+          "text": "Trend: fast editable PPT drafts.",
+          "font_size": 34
+        },
+        {
+          "layer_id": "body_points",
+          "role": "body_text",
+          "renderer": "native_text",
+          "bbox": [
+            120,
+            280,
+            760,
+            420
+          ],
+          "editable": true,
+          "z_index": 110,
+          "text": "- Trend: fast editable PPT drafts.",
+          "font_size": 22
+        },
+        {
+          "layer_id": "footer",
+          "role": "footer_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            940,
+            900,
+            40
+          ],
+          "editable": true,
+          "z_index": 120,
+          "text": "justppt V1",
+          "font_size": 11
+        },
+        {
+          "layer_id": "page_number",
+          "role": "page_number",
+          "renderer": "native_text",
+          "bbox": [
+            1600,
+            940,
+            96,
+            40
+          ],
+          "editable": true,
+          "z_index": 121,
+          "text": "3/5",
+          "font_size": 11
+        }
+      ],
+      "qa_rules": {
+        "check_text_contrast": true,
+        "check_layer_overlap": true,
+        "check_template_safe_zone": true,
+        "check_text_not_burned_into_images": true
+      }
+    },
+    {
+      "slide_id": "S04",
+      "slide_type": "body",
+      "title": "Solution: images enter manifest assembly.",
+      "layers": [
+        {
+          "layer_id": "background",
+          "role": "background_atmosphere",
+          "renderer": "bitmap_fullpage",
+          "bbox": [
+            0,
+            0,
+            1792,
+            1024
+          ],
+          "editable": false,
+          "z_index": 0,
+          "prompt": "Placeholder background for Solution: images enter manifest assembly.",
+          "asset_ref": {
+            "asset_id": "asset_s04_background_v001",
+            "task_id": "IMG_S04_BACKGROUND",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "background",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S04_background.png"
+        },
+        {
+          "layer_id": "hero_visual",
+          "role": "hero_visual",
+          "renderer": "bitmap_region",
+          "bbox": [
+            1030,
+            170,
+            610,
+            520
+          ],
+          "editable": "replaceable",
+          "z_index": 10,
+          "prompt": "Placeholder hero visual for Solution: images enter manifest assembly.",
+          "asset_ref": {
+            "asset_id": "asset_s04_hero_visual_v001",
+            "task_id": "IMG_S04_HERO_VISUAL",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "hero",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S04_hero_visual.png"
+        },
+        {
+          "layer_id": "body_container",
+          "role": "container_system",
+          "renderer": "native_shape",
+          "bbox": [
+            84,
+            235,
+            820,
+            560
+          ],
+          "editable": true,
+          "z_index": 20
+        },
+        {
+          "layer_id": "main_title",
+          "role": "title_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            88,
+            960,
+            128
+          ],
+          "editable": true,
+          "z_index": 100,
+          "text": "Solution: images enter manifest assembly.",
+          "font_size": 34
+        },
+        {
+          "layer_id": "body_points",
+          "role": "body_text",
+          "renderer": "native_text",
+          "bbox": [
+            120,
+            280,
+            760,
+            420
+          ],
+          "editable": true,
+          "z_index": 110,
+          "text": "- Solution: images enter manifest assembly.",
+          "font_size": 22
+        },
+        {
+          "layer_id": "footer",
+          "role": "footer_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            940,
+            900,
+            40
+          ],
+          "editable": true,
+          "z_index": 120,
+          "text": "justppt V1",
+          "font_size": 11
+        },
+        {
+          "layer_id": "page_number",
+          "role": "page_number",
+          "renderer": "native_text",
+          "bbox": [
+            1600,
+            940,
+            96,
+            40
+          ],
+          "editable": true,
+          "z_index": 121,
+          "text": "4/5",
+          "font_size": 11
+        }
+      ],
+      "qa_rules": {
+        "check_text_contrast": true,
+        "check_layer_overlap": true,
+        "check_template_safe_zone": true,
+        "check_text_not_burned_into_images": true
+      }
+    },
+    {
+      "slide_id": "S05",
+      "slide_type": "body",
+      "title": "Summary: visual assets plus native text.",
+      "layers": [
+        {
+          "layer_id": "background",
+          "role": "background_atmosphere",
+          "renderer": "bitmap_fullpage",
+          "bbox": [
+            0,
+            0,
+            1792,
+            1024
+          ],
+          "editable": false,
+          "z_index": 0,
+          "prompt": "Placeholder background for Summary: visual assets plus native text.",
+          "asset_ref": {
+            "asset_id": "asset_s05_background_v001",
+            "task_id": "IMG_S05_BACKGROUND",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "background",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S05_background.png"
+        },
+        {
+          "layer_id": "hero_visual",
+          "role": "hero_visual",
+          "renderer": "bitmap_region",
+          "bbox": [
+            1030,
+            170,
+            610,
+            520
+          ],
+          "editable": "replaceable",
+          "z_index": 10,
+          "prompt": "Placeholder hero visual for Summary: visual assets plus native text.",
+          "asset_ref": {
+            "asset_id": "asset_s05_hero_visual_v001",
+            "task_id": "IMG_S05_HERO_VISUAL",
+            "required": true
+          },
+          "image_policy": {
+            "allow_baked_text": false,
+            "usage": "hero",
+            "fit": "cover"
+          },
+          "asset": "assets/generated/S05_hero_visual.png"
+        },
+        {
+          "layer_id": "body_container",
+          "role": "container_system",
+          "renderer": "native_shape",
+          "bbox": [
+            84,
+            235,
+            820,
+            560
+          ],
+          "editable": true,
+          "z_index": 20
+        },
+        {
+          "layer_id": "main_title",
+          "role": "title_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            88,
+            960,
+            128
+          ],
+          "editable": true,
+          "z_index": 100,
+          "text": "Summary: visual assets plus native text.",
+          "font_size": 34
+        },
+        {
+          "layer_id": "body_points",
+          "role": "body_text",
+          "renderer": "native_text",
+          "bbox": [
+            120,
+            280,
+            760,
+            420
+          ],
+          "editable": true,
+          "z_index": 110,
+          "text": "- Summary: visual assets plus native text.",
+          "font_size": 22
+        },
+        {
+          "layer_id": "footer",
+          "role": "footer_text",
+          "renderer": "native_text",
+          "bbox": [
+            96,
+            940,
+            900,
+            40
+          ],
+          "editable": true,
+          "z_index": 120,
+          "text": "justppt V1",
+          "font_size": 11
+        },
+        {
+          "layer_id": "page_number",
+          "role": "page_number",
+          "renderer": "native_text",
+          "bbox": [
+            1600,
+            940,
+            96,
+            40
+          ],
+          "editable": true,
+          "z_index": 121,
+          "text": "5/5",
+          "font_size": 11
+        }
+      ],
+      "qa_rules": {
+        "check_text_contrast": true,
+        "check_layer_overlap": true,
+        "check_template_safe_zone": true,
+        "check_text_not_burned_into_images": true
+      }
+    }
+  ]
+}

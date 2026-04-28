@@ -1,0 +1,22 @@
+{
+  "schema_version": "justppt-user-plan-normalized-v1",
+  "input_mode": "outline",
+  "summary": "",
+  "slides": [
+    {
+      "slide_id": "S01",
+      "slide_type": "cover",
+      "title": "",
+      "message_goal": "",
+      "content_blocks": [],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": true,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    }
+  ],
+  "risk_notes": []
+}

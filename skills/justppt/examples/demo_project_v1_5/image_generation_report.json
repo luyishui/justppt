@@ -1,0 +1,112 @@
+{
+  "version": "1.5",
+  "project_id": "demo_project_v1_5",
+  "provider_mode": "mock",
+  "total_tasks": 10,
+  "succeeded": 10,
+  "failed": 0,
+  "fallback_used": false,
+  "results": [
+    {
+      "task_id": "IMG_S01_BACKGROUND",
+      "status": "ready",
+      "path": "assets/generated/S01_background.png",
+      "width_px": 1792,
+      "height_px": 1024,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S01_HERO_VISUAL",
+      "status": "ready",
+      "path": "assets/generated/S01_hero_visual.png",
+      "width_px": 610,
+      "height_px": 520,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S02_BACKGROUND",
+      "status": "ready",
+      "path": "assets/generated/S02_background.png",
+      "width_px": 1792,
+      "height_px": 1024,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S02_HERO_VISUAL",
+      "status": "ready",
+      "path": "assets/generated/S02_hero_visual.png",
+      "width_px": 610,
+      "height_px": 520,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S03_BACKGROUND",
+      "status": "ready",
+      "path": "assets/generated/S03_background.png",
+      "width_px": 1792,
+      "height_px": 1024,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S03_HERO_VISUAL",
+      "status": "ready",
+      "path": "assets/generated/S03_hero_visual.png",
+      "width_px": 610,
+      "height_px": 520,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S04_BACKGROUND",
+      "status": "ready",
+      "path": "assets/generated/S04_background.png",
+      "width_px": 1792,
+      "height_px": 1024,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S04_HERO_VISUAL",
+      "status": "ready",
+      "path": "assets/generated/S04_hero_visual.png",
+      "width_px": 610,
+      "height_px": 520,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S05_BACKGROUND",
+      "status": "ready",
+      "path": "assets/generated/S05_background.png",
+      "width_px": 1792,
+      "height_px": 1024,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    },
+    {
+      "task_id": "IMG_S05_HERO_VISUAL",
+      "status": "ready",
+      "path": "assets/generated/S05_hero_visual.png",
+      "width_px": 610,
+      "height_px": 520,
+      "provider": "mock",
+      "source": "mock_generated",
+      "error": null
+    }
+  ],
+  "failures": []
+}

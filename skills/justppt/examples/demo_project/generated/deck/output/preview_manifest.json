@@ -1,0 +1,21 @@
+{
+  "schema_version": "justppt-preview-manifest-v1",
+  "source_pptx": "output/deck_v1.pptx",
+  "items": [
+    {
+      "slide_id": "S01",
+      "title": "AI Agent 投资人路演",
+      "preview": "output/previews/S01.svg"
+    },
+    {
+      "slide_id": "S02",
+      "title": "请创建一套 3 页路演 PPT，受众是早期投资人。",
+      "preview": "output/previews/S02.svg"
+    },
+    {
+      "slide_id": "S03",
+      "title": "说明企业为什么需要可控的 AI Agent 工作流。",
+      "preview": "output/previews/S03.svg"
+    }
+  ]
+}

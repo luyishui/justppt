@@ -1,0 +1,106 @@
+{
+  "schema_version": "justppt-user-plan-normalized-v1",
+  "input_mode": "page-plan",
+  "summary": "Normalized user plan for AI Agent 投资人路演",
+  "slides": [
+    {
+      "slide_id": "S01",
+      "slide_type": "cover",
+      "title": "AI Agent 投资人路演",
+      "message_goal": "AI Agent 投资人路演",
+      "content_blocks": [
+        "AI Agent 投资人路演"
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": true,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S02",
+      "slide_type": "body",
+      "title": "请创建一套 3 页路演 PPT，受众是早期投资人。",
+      "message_goal": "请创建一套 3 页路演 PPT，受众是早期投资人。",
+      "content_blocks": [
+        "请创建一套 3 页路演 PPT，受众是早期投资人。"
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S03",
+      "slide_type": "body",
+      "title": "说明企业为什么需要可控的 AI Agent 工作流。",
+      "message_goal": "说明企业为什么需要可控的 AI Agent 工作流。",
+      "content_blocks": [
+        "说明企业为什么需要可控的 AI Agent 工作流。"
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S04",
+      "slide_type": "body",
+      "title": "展示 justppt 如何用可编辑文本和图像化视觉快速生成高质量 PPT。",
+      "message_goal": "展示 justppt 如何用可编辑文本和图像化视觉快速生成高质量 PPT。",
+      "content_blocks": [
+        "展示 justppt 如何用可编辑文本和图像化视觉快速生成高质量 PPT。"
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S05",
+      "slide_type": "body",
+      "title": "给出一个清晰的下一步合作计划。",
+      "message_goal": "给出一个清晰的下一步合作计划。",
+      "content_blocks": [
+        "给出一个清晰的下一步合作计划。"
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    },
+    {
+      "slide_id": "S06",
+      "slide_type": "body",
+      "title": "页面计划",
+      "message_goal": "页面计划",
+      "content_blocks": [
+        "页面计划"
+      ],
+      "density": "medium",
+      "missing_evidence": [],
+      "rendering_notes": {
+        "image_suitable": false,
+        "chart_suitable": false,
+        "native_text_required": true
+      }
+    }
+  ],
+  "risk_notes": [
+    "User plan preserved; confirm density and missing evidence before generation."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.5",
+  "project_id": "deck_001",
+  "provider_mode": "mock",
+  "total_tasks": 0,
+  "succeeded": 0,
+  "failed": 0,
+  "fallback_used": false,
+  "results": [],
+  "failures": []
+}

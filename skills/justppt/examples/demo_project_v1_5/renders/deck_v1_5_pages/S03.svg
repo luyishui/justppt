@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1792" height="1024" viewBox="0 0 1792 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8EEF8"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1792" height="1024" fill="url(#bg)"/>
+  <rect x="84" y="235" width="820" height="560" rx="28" fill="#FFFFFF" stroke="#D9E1EF"/>
+  <rect x="1030" y="170" width="610" height="520" rx="36" fill="#D6E2F6" stroke="#C8D5EA"/>
+  <text x="1060" y="250" font-family="Arial, sans-serif" font-size="20" fill="#667085">assets/generated/S03_hero_visual.png</text>
+  <text x="96" y="160" font-family="Arial, sans-serif" font-size="44" fill="#172033">Trend: fast editable PPT drafts.</text>
+  <text x="130" y="330" font-family="Arial, sans-serif" font-size="26" fill="#344054">- Trend: fast editable PPT drafts.</text>
+  <text x="1060" y="430" font-family="Arial, sans-serif" font-size="32" fill="#667085">image-enabled preview</text>
+  <text x="96" y="990" font-family="Arial, sans-serif" font-size="18" fill="#667085">assets/generated/S03_background.png</text>
+</svg>

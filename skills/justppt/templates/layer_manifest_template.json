@@ -1,0 +1,10 @@
+{
+  "schema_version": "justppt-layer-manifest-v1",
+  "canvas": {
+    "width_px": 1792,
+    "height_px": 1024,
+    "ppt_width_in": 13.333,
+    "ppt_height_in": 7.5
+  },
+  "slides": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "justppt-preview-manifest-v1.5",
+  "source_pptx": "output/deck_v1_5.pptx",
+  "items": [
+    {
+      "slide_id": "S01",
+      "title": "JustPPT V1.5 Image Demo",
+      "preview": "renders/deck_v1_5_pages/S01.svg",
+      "image_path": "renders/deck_v1_5_pages/S01.png",
+      "status": "ok"
+    },
+    {
+      "slide_id": "S02",
+      "title": "Agenda: V1, V1.5, V2.",
+      "preview": "renders/deck_v1_5_pages/S02.svg",
+      "image_path": "renders/deck_v1_5_pages/S02.png",
+      "status": "ok"
+    },
+    {
+      "slide_id": "S03",
+      "title": "Trend: fast editable PPT drafts.",
+      "preview": "renders/deck_v1_5_pages/S03.svg",
+      "image_path": "renders/deck_v1_5_pages/S03.png",
+      "status": "ok"
+    },
+    {
+      "slide_id": "S04",
+      "title": "Solution: images enter manifest assembly.",
+      "preview": "renders/deck_v1_5_pages/S04.svg",
+      "image_path": "renders/deck_v1_5_pages/S04.png",
+      "status": "ok"
+    },
+    {
+      "slide_id": "S05",
+      "title": "Summary: visual assets plus native text.",
+      "preview": "renders/deck_v1_5_pages/S05.svg",
+      "image_path": "renders/deck_v1_5_pages/S05.png",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "justppt-retouch-plan-v1.5",
+  "version": "1.5",
+  "actions": [
+    {
+      "slide_id": "S01",
+      "target_layer": "background",
+      "route": "regenerate_background_image",
+      "change_request": "背景太花，标题不够突出。",
+      "reuse": [
+        "bbox",
+        "style_anchor"
+      ],
+      "status": "planned_only_v1_5"
+    },
+    {
+      "slide_id": "S04",
+      "target_layer": "hero_visual",
+      "route": "regenerate_hero_image",
+      "change_request": "右侧主视觉换成更商务的风格。",
+      "reuse": [
+        "bbox",
+        "style_anchor"
+      ],
+      "status": "planned_only_v1_5"
+    },
+    {
+      "slide_id": "S04",
+      "target_layer": "body_points",
+      "route": "edit_native_text",
+      "change_request": "正文第二条缩短。",
+      "reuse": [],
+      "status": "planned_only_v1_5"
+    }
+  ]
+}

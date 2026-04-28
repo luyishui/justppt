@@ -1,0 +1,42 @@
+{
+  "schema_version": "justppt-project-state-v1",
+  "project_id": "deck_001",
+  "status": "initialized",
+  "current_stage": "initialized",
+  "version": "v1",
+  "created_by": "justppt",
+  "confirmed": {
+    "content_plan": false,
+    "design_direction": false,
+    "slide_blueprint": false,
+    "sample_pages": false,
+    "full_generation": false
+  },
+  "canvas": {
+    "width_px": 1792,
+    "height_px": 1024,
+    "ratio": "16:9",
+    "ppt_width_in": 13.333,
+    "ppt_height_in": 7.5
+  },
+  "inputs": {
+    "brief": null,
+    "template": null,
+    "materials": []
+  },
+  "artifacts": {
+    "content_report": null,
+    "user_plan_normalized": null,
+    "design_spec": null,
+    "slide_blueprint": null,
+    "template_profile": null,
+    "layer_manifest": null,
+    "image_prompt_manifest": null,
+    "pptx": null,
+    "qa_report": null,
+    "review_html": null,
+    "retouch_plan": null
+  },
+  "next_step": "Run normalize_content.py, then ask for content confirmation.",
+  "risk_notes": []
+}

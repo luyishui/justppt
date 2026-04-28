@@ -1,0 +1,67 @@
+{
+  "schema_version": "justppt-image-prompts-v1",
+  "provider": "placeholder",
+  "adapter": "local_placeholder_png",
+  "items": [
+    {
+      "slide_id": "S01",
+      "layer_id": "background",
+      "role": "background_atmosphere",
+      "renderer": "bitmap_fullpage",
+      "prompt": "Placeholder background for AI Agent 投资人路演",
+      "asset": "assets/S01_background.png",
+      "preview_asset": "assets/S01_background.svg",
+      "provider_status": "placeholder_only"
+    },
+    {
+      "slide_id": "S01",
+      "layer_id": "hero_visual",
+      "role": "hero_visual",
+      "renderer": "bitmap_region",
+      "prompt": "Placeholder hero visual for AI Agent 投资人路演",
+      "asset": "assets/S01_hero_visual.png",
+      "preview_asset": "assets/S01_hero_visual.svg",
+      "provider_status": "placeholder_only"
+    },
+    {
+      "slide_id": "S02",
+      "layer_id": "background",
+      "role": "background_atmosphere",
+      "renderer": "bitmap_fullpage",
+      "prompt": "Placeholder background for 请创建一套 3 页路演 PPT，受众是早期投资人。",
+      "asset": "assets/S02_background.png",
+      "preview_asset": "assets/S02_background.svg",
+      "provider_status": "placeholder_only"
+    },
+    {
+      "slide_id": "S02",
+      "layer_id": "hero_visual",
+      "role": "hero_visual",
+      "renderer": "bitmap_region",
+      "prompt": "Placeholder hero visual for 请创建一套 3 页路演 PPT，受众是早期投资人。",
+      "asset": "assets/S02_hero_visual.png",
+      "preview_asset": "assets/S02_hero_visual.svg",
+      "provider_status": "placeholder_only"
+    },
+    {
+      "slide_id": "S03",
+      "layer_id": "background",
+      "role": "background_atmosphere",
+      "renderer": "bitmap_fullpage",
+      "prompt": "Placeholder background for 说明企业为什么需要可控的 AI Agent 工作流。",
+      "asset": "assets/S03_background.png",
+      "preview_asset": "assets/S03_background.svg",
+      "provider_status": "placeholder_only"
+    },
+    {
+      "slide_id": "S03",
+      "layer_id": "hero_visual",
+      "role": "hero_visual",
+      "renderer": "bitmap_region",
+      "prompt": "Placeholder hero visual for 说明企业为什么需要可控的 AI Agent 工作流。",
+      "asset": "assets/S03_hero_visual.png",
+      "preview_asset": "assets/S03_hero_visual.svg",
+      "provider_status": "placeholder_only"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "justppt-template-profile-v1",
+  "source": null,
+  "canvas": {
+    "width_px": 1792,
+    "height_px": 1024,
+    "ratio": "16:9",
+    "ppt_width_in": 13.333,
+    "ppt_height_in": 7.5
+  },
+  "theme_colors": [
+    "#F7F8FA",
+    "#172033",
+    "#2F6FED",
+    "#E8EEF8"
+  ],
+  "fonts": [
+    "Aptos",
+    "Microsoft YaHei"
+  ],
+  "safe_zones": {
+    "margin_px": 64,
+    "title_zone": [
+      96,
+      72,
+      1000,
+      150
+    ],
+    "footer_zone": [
+      96,
+      940,
+      1600,
+      48
+    ],
+    "logo_zone": [
+      1500,
+      900,
+      220,
+      72
+    ]
+  },
+  "fixed_elements": {
+    "logo": null,
+    "footer": "justppt V1",
+    "page_number": true
+  },
+  "inheritance_level": "loose",
+  "risk_notes": [
+    "No template supplied; using default V1 profile."
+  ]
+}

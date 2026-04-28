@@ -1,0 +1,353 @@
+{
+  "schema_version": "justppt-qa-report-v1",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "required:project_state.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:design_spec.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:slide_blueprint.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:template_profile.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:layer_manifest.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:content_report_or_user_plan",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:canvas_fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:slide_fields:S01",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S01:background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S01:background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S01:hero_visual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S01:hero_visual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S01:body_container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S01:body_container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S01:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S01:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S01:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S01:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S01:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S01:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S01:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S01:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S01:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S01:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S01:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S01:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:slide_fields:S02",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S02:background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S02:background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S02:hero_visual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S02:hero_visual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S02:body_container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S02:body_container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S02:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S02:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S02:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S02:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S02:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S02:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S02:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S02:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S02:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S02:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S02:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S02:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:slide_fields:S03",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S03:background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S03:background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S03:hero_visual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S03:hero_visual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S03:body_container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S03:body_container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S03:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S03:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S03:main_title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S03:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S03:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S03:body_points",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S03:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S03:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S03:footer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:layer_fields:S03:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bbox:S03:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "text_fit:S03:page_number",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest:has_slides",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "confirmation:content_plan",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "confirmation:design_direction",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "confirmation:slide_blueprint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pptx:exists",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "warnings": [],
+  "failures": []
+}

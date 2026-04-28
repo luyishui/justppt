@@ -1,0 +1,14 @@
+{
+  "pages": [
+    {
+      "page_id": "S02",
+      "requested_action": "edit-text",
+      "page_comment": "把机会页正文压缩成更适合投资人阅读的三条短句。"
+    },
+    {
+      "page_id": "S03",
+      "requested_action": "change-image",
+      "page_comment": "主视觉更偏企业级产品演示，不要太抽象。"
+    }
+  ]
+}
